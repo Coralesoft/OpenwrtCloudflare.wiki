@@ -1,6 +1,6 @@
 # Raspberry Pi 4 OpenWrt Router running Cloudflare tunnels
 
-This is a collection of scripts and instructions to on how to setup a Cloudflare tunnel on an Rasberry Pi4 running as a OpenWrt router
+This is an install script to setup a Cloudflare tunnel on an Rasberry Pi4 running as a OpenWrt router
 
 ### Scripts:
 
@@ -16,7 +16,7 @@ The script pulls down the latest version of cloudflared and installs it
 ### Prerequisite:
 - You have a active cloudflare account
 - You have a domain with DNS managed via cloudflare
-- you are logged into the cloudflare web console 
+- you are logged into the cloudflare web console (time saver)
 
 
 ## uninstall-cloudflared.sh
