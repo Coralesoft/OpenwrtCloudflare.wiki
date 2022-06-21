@@ -1,4 +1,4 @@
-# Raspberry Pi 4 OpenWrt Router running Cloudflare tunnels
+# Raspberry Pi 4 OpenWrt Router running Cloudflare tunnels 2022.06.8
 
 This is an install script to setup a Cloudflare tunnel on an Rasberry Pi4 running as a OpenWrt router
 
