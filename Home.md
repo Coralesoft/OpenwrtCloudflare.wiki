@@ -5,6 +5,8 @@ or running a machine based on OpenWrt x86\
 This allows both locally or Web Managed Tunnels\
 Script Version: 2022.11.1
 
+[if you like this work please buy me a coffee :)](https://www.buymeacoffee.com/r6zt79njh5m)
+
 ### Scripts:
 
 
