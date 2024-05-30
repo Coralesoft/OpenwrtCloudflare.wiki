@@ -67,15 +67,7 @@ The installation script offers two configuration paths:
 
 **3. Final Configuration**
 
-For Locally Managed Configuration, configure the `/root/.cloudflared/config.yml` file with your specific settings. This file will be generated for you during the installation process. Example:
-\`\`\`yaml
-tunnel: YOUR_TUNNEL_ID
-credentials-file: /root/.cloudflared/YOUR_TUNNEL_ID.json
-ingress:
-  - hostname: YOUR_DOMAIN
-    service: http://localhost:80
-  - service: http_status:404
-\`\`\`
+For Locally Managed Configuration, configure the `/root/.cloudflared/config.yml` file with your specific settings. This file will be generated for you during the installation process. 
 
 **4. Automatic Updates**
 
